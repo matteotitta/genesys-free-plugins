@@ -1,15 +1,8 @@
 ---
-name: icp-research
-description: >-
-  Builds an ideal customer profile from evidence: case studies, testimonials, customer logos, solutions
-  pages, reviews and any sales notes you have. Produces market sizing layers, firmographic segments, a
-  champion and an economic buyer persona, a negative ICP, intent signals, customer proof points and a
-  voice-of-customer section in the buyers' own words, every claim sourced. Triggers: "ICP research",
-  "ideal customer profile", "who are our customers", "customer segments", "buyer personas", "who should
-  we target". Run after /company-context. Not for competitor analysis (use /competitor-research) or call
-  transcript patterns (use /win-loss).
-version: '1.0.0'
-license: MIT
+name: "icp-research"
+description: "Builds an ideal customer profile from evidence: case studies, testimonials, customer logos, solutions pages, reviews and any sales notes you have. Produces market sizing layers, firmographic segments, a champion and an economic buyer persona, a negative ICP, intent signals, customer proof points and a voice-of-customer section in the buyers' own words, every claim sourced. Triggers: \"ICP research\", \"ideal customer profile\", \"who are our customers\", \"customer segments\", \"buyer personas\", \"who should we target\". Run after /company-context. Not for competitor analysis (use /competitor-research) or call transcript patterns (use /win-loss)."
+version: "1.0.0"
+license: "MIT"
 ---
 
 # ICP research

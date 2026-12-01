@@ -1,8 +1,8 @@
 ---
-name: linkedin-expert-posts
-description: 'Writes authority LinkedIn posts in the author''s voice: contrarian takes, frameworks, industry analysis, expert breakdowns and predictions. Each post puts proof in the first lines, makes one point, and ends on one belief you want the buyer to hold, so it builds the trust that turns into messages and calls. Triggers: "expert post", "thought leadership post", "hot take", "framework post", "industry take", "contrarian take", "what most people get wrong about". Not for personal stories (use linkedin-personal-posts).'
-version: '1.0.0'
-license: MIT
+name: "linkedin-expert-posts"
+description: "Writes authority LinkedIn posts in the author's voice: contrarian takes, frameworks, industry analysis, expert breakdowns and predictions. Each post puts proof in the first lines, makes one point, and ends on one belief you want the buyer to hold, so it builds the trust that turns into messages and calls. Triggers: \"expert post\", \"thought leadership post\", \"hot take\", \"framework post\", \"industry take\", \"contrarian take\", \"what most people get wrong about\". Not for personal stories (use linkedin-personal-posts)."
+version: "1.0.0"
+license: "MIT"
 ---
 
 # LinkedIn expert posts

@@ -1,15 +1,8 @@
 ---
-name: win-loss
-description: >-
-  Analyses sales call transcripts (and churn or renewal calls) to find why deals are won, lost, kept or
-  churned. Reads each call across six dimensions (product, messaging, sales process, pricing,
-  competition, customer context), pulls verbatim quotes with the speaker named, counts how often each
-  pattern appears, and writes findings with recommendations. Works with any recorder export or pasted
-  text. Triggers: "win/loss analysis", "why do we lose", "why do we win", "analyse these sales calls",
-  "lost deals", "churn analysis", "objection patterns". Feeds /positioning and /messaging. Not for
-  general meeting summaries or competitor research (use /competitor-research).
-version: '1.0.0'
-license: MIT
+name: "win-loss"
+description: "Analyses sales call transcripts (and churn or renewal calls) to find why deals are won, lost, kept or churned. Reads each call across six dimensions (product, messaging, sales process, pricing, competition, customer context), pulls verbatim quotes with the speaker named, counts how often each pattern appears, and writes findings with recommendations. Works with any recorder export or pasted text. Triggers: \"win/loss analysis\", \"why do we lose\", \"why do we win\", \"analyse these sales calls\", \"lost deals\", \"churn analysis\", \"objection patterns\". Feeds /positioning and /messaging. Not for general meeting summaries or competitor research (use /competitor-research)."
+version: "1.0.0"
+license: "MIT"
 ---
 
 # Win-loss

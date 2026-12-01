@@ -1,8 +1,8 @@
 ---
-name: linkedin-personal-posts
-description: 'Writes personal LinkedIn posts in the author''s own voice: full story posts built from real experiences, plus short formats (behind the work, a quick thought, a life-outside-work post). Each story maps to one buyer pain so it builds trust with the right audience. Never invents stories or numbers. Triggers: "personal post", "story post", "founder story", "credibility post", "personal LinkedIn series", "behind the scenes post". Not for educational or framework posts (use linkedin-expert-posts).'
-version: '1.0.0'
-license: MIT
+name: "linkedin-personal-posts"
+description: "Writes personal LinkedIn posts in the author's own voice: full story posts built from real experiences, plus short formats (behind the work, a quick thought, a life-outside-work post). Each story maps to one buyer pain so it builds trust with the right audience. Never invents stories or numbers. Triggers: \"personal post\", \"story post\", \"founder story\", \"credibility post\", \"personal LinkedIn series\", \"behind the scenes post\". Not for educational or framework posts (use linkedin-expert-posts)."
+version: "1.0.0"
+license: "MIT"
 ---
 
 # LinkedIn personal posts

@@ -1,14 +1,8 @@
 ---
-name: brand-kit
-description: >-
-  Extracts a company's visual identity from screenshots (best) or its website (fallback) and writes a
-  DESIGN.md brand file: machine-readable tokens for colours, typography, spacing, corner radius and logo
-  usage, plus short prose explaining how and when to use each, and a list of do's and don'ts. Any later
-  page, deck, carousel or ad can read the tokens instead of guessing. Triggers: "brand kit", "brand
-  guidelines", "extract our brand", "design tokens", "colours and fonts from", "visual identity",
-  "DESIGN.md". Not for tone of voice (use /tov-guidelines) or messaging (use /messaging).
-version: '1.0.0'
-license: MIT
+name: "brand-kit"
+description: "Extracts a company's visual identity from screenshots (best) or its website (fallback) and writes a DESIGN.md brand file: machine-readable tokens for colours, typography, spacing, corner radius and logo usage, plus short prose explaining how and when to use each, and a list of do's and don'ts. Any later page, deck, carousel or ad can read the tokens instead of guessing. Triggers: \"brand kit\", \"brand guidelines\", \"extract our brand\", \"design tokens\", \"colours and fonts from\", \"visual identity\", \"DESIGN.md\". Not for tone of voice (use /tov-guidelines) or messaging (use /messaging)."
+version: "1.0.0"
+license: "MIT"
 ---
 
 # Brand kit

@@ -1,11 +1,8 @@
 ---
-name: content-audit
-description: 'Audits a B2B company''s existing content across blog, newsletter, LinkedIn, YouTube and events to set a baseline
-  before planning. Produces a channel inventory, cadence and topic counts, funnel-stage mix, 1-5 scores per dimension, gaps
-  and a ranked list of fixes. Triggers: "content audit", "audit our content", "content gaps", "what content do we have",
-  "assess our content", "review our blog and LinkedIn". Diagnostic only: it does not write new content. Feeds /content-strategy.'
-version: '1.0.0'
-license: MIT
+name: "content-audit"
+description: "Audits a B2B company's existing content across blog, newsletter, LinkedIn, YouTube and events to set a baseline before planning. Produces a channel inventory, cadence and topic counts, funnel-stage mix, 1-5 scores per dimension, gaps and a ranked list of fixes. Triggers: \"content audit\", \"audit our content\", \"content gaps\", \"what content do we have\", \"assess our content\", \"review our blog and LinkedIn\". Diagnostic only: it does not write new content. Feeds /content-strategy."
+version: "1.0.0"
+license: "MIT"
 ---
 
 # Content audit

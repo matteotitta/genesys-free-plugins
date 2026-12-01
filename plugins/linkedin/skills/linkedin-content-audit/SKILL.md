@@ -1,8 +1,8 @@
 ---
-name: linkedin-content-audit
-description: 'Audits the recent posts of one or more LinkedIn creators (yours, a competitor, or people your buyers follow) and shows what works: hook types, post types, formats, calls to action and engagement, with a comparison across profiles. Diagnostic only; it does not write posts. Triggers: "LinkedIn content audit", "audit LinkedIn profiles", "analyse creator posts", "benchmark LinkedIn creators", "what is working on my LinkedIn", "LinkedIn pattern analysis".'
-version: '1.0.0'
-license: MIT
+name: "linkedin-content-audit"
+description: "Audits the recent posts of one or more LinkedIn creators (yours, a competitor, or people your buyers follow) and shows what works: hook types, post types, formats, calls to action and engagement, with a comparison across profiles. Diagnostic only; it does not write posts. Triggers: \"LinkedIn content audit\", \"audit LinkedIn profiles\", \"analyse creator posts\", \"benchmark LinkedIn creators\", \"what is working on my LinkedIn\", \"LinkedIn pattern analysis\"."
+version: "1.0.0"
+license: "MIT"
 ---
 
 # LinkedIn content audit

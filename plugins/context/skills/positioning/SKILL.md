@@ -1,15 +1,8 @@
 ---
-name: positioning
-description: >-
-  Develops B2B SaaS positioning from your ICP, competitor and win-loss evidence. Maps what buyers compare
-  you to, chooses between leading with a category or a problem, picks a primary and secondary anchor and
-  up to three defensible differentiators, lays out 2 to 4 worked positioning options with a comparison
-  canvas so you can decide, then locks the chosen one and tests it (clarity ladder, guarantee test).
-  Triggers: "positioning", "how do we position", "what category are we in", "how do we differentiate
-  from", "our homepage is confusing", "positioning options". Run before /messaging. Not for taglines or
-  a messaging library (use /messaging).
-version: '1.0.0'
-license: MIT
+name: "positioning"
+description: "Develops B2B SaaS positioning from your ICP, competitor and win-loss evidence. Maps what buyers compare you to, chooses between leading with a category or a problem, picks a primary and secondary anchor and up to three defensible differentiators, lays out 2 to 4 worked positioning options with a comparison canvas so you can decide, then locks the chosen one and tests it (clarity ladder, guarantee test). Triggers: \"positioning\", \"how do we position\", \"what category are we in\", \"how do we differentiate from\", \"our homepage is confusing\", \"positioning options\". Run before /messaging. Not for taglines or a messaging library (use /messaging)."
+version: "1.0.0"
+license: "MIT"
 ---
 
 # Positioning

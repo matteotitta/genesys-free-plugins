@@ -1,8 +1,8 @@
 ---
-name: linkedin-profile
-description: 'Audits a LinkedIn profile and rewrites the copy so it speaks to one buyer and earns the click: a scored audit of 8 sections, a number check, three headline options, an About section in long and short form, every Experience entry, a Featured plan and a banner brief. Copy only; it does not render images. Triggers: "LinkedIn profile", "profile audit", "optimise my LinkedIn profile", "rewrite my headline", "fix my About section", "banner copy", "my profile is not converting". Not for posts, comments or carousels (use the other linkedin skills in this plugin).'
-version: '1.0.0'
-license: MIT
+name: "linkedin-profile"
+description: "Audits a LinkedIn profile and rewrites the copy so it speaks to one buyer and earns the click: a scored audit of 8 sections, a number check, three headline options, an About section in long and short form, every Experience entry, a Featured plan and a banner brief. Copy only; it does not render images. Triggers: \"LinkedIn profile\", \"profile audit\", \"optimise my LinkedIn profile\", \"rewrite my headline\", \"fix my About section\", \"banner copy\", \"my profile is not converting\". Not for posts, comments or carousels (use the other linkedin skills in this plugin)."
+version: "1.0.0"
+license: "MIT"
 ---
 
 # LinkedIn profile

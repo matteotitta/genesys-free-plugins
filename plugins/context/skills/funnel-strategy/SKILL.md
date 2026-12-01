@@ -1,14 +1,8 @@
 ---
-name: funnel-strategy
-description: >-
-  Works out a company's go-to-market motion (product-led, sales-led or hybrid) from its website and
-  pricing, then maps the funnel stage by stage: a definition, strategy, leading inputs the team controls,
-  lagging outputs with targets, cadence and owner for each stage, MQL, SQL and PQL criteria, post-sale
-  stages, closed-lost re-entry paths and backward funnel maths from a revenue target. Triggers: "funnel
-  strategy", "funnel stages", "pipeline stages", "PLG vs SLG", "lead qualification criteria", "map our
-  sales process", "how do leads flow". Feeds /goals. Not for setting the target itself (use /goals).
-version: '1.0.0'
-license: MIT
+name: "funnel-strategy"
+description: "Works out a company's go-to-market motion (product-led, sales-led or hybrid) from its website and pricing, then maps the funnel stage by stage: a definition, strategy, leading inputs the team controls, lagging outputs with targets, cadence and owner for each stage, MQL, SQL and PQL criteria, post-sale stages, closed-lost re-entry paths and backward funnel maths from a revenue target. Triggers: \"funnel strategy\", \"funnel stages\", \"pipeline stages\", \"PLG vs SLG\", \"lead qualification criteria\", \"map our sales process\", \"how do leads flow\". Feeds /goals. Not for setting the target itself (use /goals)."
+version: "1.0.0"
+license: "MIT"
 ---
 
 # Funnel strategy

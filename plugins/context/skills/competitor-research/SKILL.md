@@ -1,15 +1,8 @@
 ---
-name: competitor-research
-description: >-
-  Researches one B2B SaaS competitor across 13 dimensions (company, product, ICP, pricing, reviews,
-  content, launches, search and AI visibility, tech stack, hiring, go-to-market, social, paid ads) and
-  writes a sourced dossier with an executive summary, a threat level, strengths and weaknesses, and a
-  data gaps section. Run it once per competitor, then compare. Triggers: "competitor analysis",
-  "competitor research on", "what is [competitor] doing", "compare us to", "competitive landscape",
-  "battlecard prep". Run after /company-context and /icp-research. Not for researching your own company
-  (use /company-context).
-version: '1.0.0'
-license: MIT
+name: "competitor-research"
+description: "Researches one B2B SaaS competitor across 13 dimensions (company, product, ICP, pricing, reviews, content, launches, search and AI visibility, tech stack, hiring, go-to-market, social, paid ads) and writes a sourced dossier with an executive summary, a threat level, strengths and weaknesses, and a data gaps section. Run it once per competitor, then compare. Triggers: \"competitor analysis\", \"competitor research on\", \"what is [competitor] doing\", \"compare us to\", \"competitive landscape\", \"battlecard prep\". Run after /company-context and /icp-research. Not for researching your own company (use /company-context)."
+version: "1.0.0"
+license: "MIT"
 ---
 
 # Competitor research

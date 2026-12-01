@@ -1,11 +1,8 @@
 ---
-name: thought-leadership
-description: 'Writes long-form thought leadership (articles, essays, whitepapers, guest posts) built on one contrarian, specific
-  governing thought, with every claim sourced. Works in three approved stages: argument outline, prose draft, polish. Triggers:
-  "thought leadership article", "long-form piece", "write a whitepaper", "write an article about", "turn this insight into an
-  essay", "guest post". Not for short social posts or website copy.'
-version: '1.0.0'
-license: MIT
+name: "thought-leadership"
+description: "Writes long-form thought leadership (articles, essays, whitepapers, guest posts) built on one contrarian, specific governing thought, with every claim sourced. Works in three approved stages: argument outline, prose draft, polish. Triggers: \"thought leadership article\", \"long-form piece\", \"write a whitepaper\", \"write an article about\", \"turn this insight into an essay\", \"guest post\". Not for short social posts or website copy."
+version: "1.0.0"
+license: "MIT"
 ---
 
 # Thought leadership

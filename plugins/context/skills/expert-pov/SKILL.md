@@ -1,15 +1,8 @@
 ---
-name: expert-pov
-description: >-
-  Draws out a founder's or expert's point of view: what they believe about their market that others
-  don't, the hot takes they'd defend, the stories behind them, and their taste. Generates interview
-  questions, works from answers, a live call or existing content, and ends with ranked One Big Idea
-  candidates for thought leadership and positioning. Triggers: "expert POV", "founder POV", "one big
-  idea", "OBI", "contrarian beliefs", "what makes our founder different", "thought leadership
-  foundation", "founder interview questions". Feeds /positioning and /tov-guidelines. Not for writing
-  posts or articles, and not for brand voice rules (use /tov-guidelines).
-version: '1.0.0'
-license: MIT
+name: "expert-pov"
+description: "Draws out a founder's or expert's point of view: what they believe about their market that others don't, the hot takes they'd defend, the stories behind them, and their taste. Generates interview questions, works from answers, a live call or existing content, and ends with ranked One Big Idea candidates for thought leadership and positioning. Triggers: \"expert POV\", \"founder POV\", \"one big idea\", \"OBI\", \"contrarian beliefs\", \"what makes our founder different\", \"thought leadership foundation\", \"founder interview questions\". Feeds /positioning and /tov-guidelines. Not for writing posts or articles, and not for brand voice rules (use /tov-guidelines)."
+version: "1.0.0"
+license: "MIT"
 ---
 
 # Expert POV

@@ -1,8 +1,8 @@
 ---
-name: linkedin-carousels
-description: 'Plans a LinkedIn carousel people finish reading: the story arc, slide-by-slide copy, a layout brief per slide using your brand colours and fonts, and the post caption, ready to build in Figma, Canva or Google Slides. Five content types: How I, How to, case study, framework, listicle. Triggers: "carousel", "LinkedIn carousel", "slide post for LinkedIn", "document post", "turn this into a carousel", "carousel about".'
-version: '1.0.0'
-license: MIT
+name: "linkedin-carousels"
+description: "Plans a LinkedIn carousel people finish reading: the story arc, slide-by-slide copy, a layout brief per slide using your brand colours and fonts, and the post caption, ready to build in Figma, Canva or Google Slides. Five content types: How I, How to, case study, framework, listicle. Triggers: \"carousel\", \"LinkedIn carousel\", \"slide post for LinkedIn\", \"document post\", \"turn this into a carousel\", \"carousel about\"."
+version: "1.0.0"
+license: "MIT"
 ---
 
 # LinkedIn carousels

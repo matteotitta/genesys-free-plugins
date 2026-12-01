@@ -1,11 +1,8 @@
 ---
-name: content-strategy
-description: 'Builds a B2B content strategy from your context files: topic clusters tied to real ICP problems, funnel mapping,
-  a channel mix, cadence and volume targets, and a 90-day plan. Triggers: "content strategy", "content pillars", "content
-  plan", "90-day content plan", "what should we publish", "content roadmap", "LinkedIn content strategy", "newsletter strategy".
-  Not for writing individual pieces. Hands off to /content-ops to turn the plan into a calendar and pipeline.'
-version: '1.0.0'
-license: MIT
+name: "content-strategy"
+description: "Builds a B2B content strategy from your context files: topic clusters tied to real ICP problems, funnel mapping, a channel mix, cadence and volume targets, and a 90-day plan. Triggers: \"content strategy\", \"content pillars\", \"content plan\", \"90-day content plan\", \"what should we publish\", \"content roadmap\", \"LinkedIn content strategy\", \"newsletter strategy\". Not for writing individual pieces. Hands off to /content-ops to turn the plan into a calendar and pipeline."
+version: "1.0.0"
+license: "MIT"
 ---
 
 # Content strategy

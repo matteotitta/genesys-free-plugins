@@ -1,8 +1,8 @@
 ---
-name: linkedin-comment
-description: 'Writes LinkedIn comments on other people''s posts that read human and build relationships with buyers and the people they follow. Each comment quotes something specific from the post, adds the author''s own experience, and ends on a sharp point or a real question. Bans generic praise, pitching and engagement bait. Also works for thread replies in communities and Slack. Triggers: "comment on this post", "LinkedIn comment", "write a comment", "reply to this post", "engage with this post", "my comments for today".'
-version: '1.0.0'
-license: MIT
+name: "linkedin-comment"
+description: "Writes LinkedIn comments on other people's posts that read human and build relationships with buyers and the people they follow. Each comment quotes something specific from the post, adds the author's own experience, and ends on a sharp point or a real question. Bans generic praise, pitching and engagement bait. Also works for thread replies in communities and Slack. Triggers: \"comment on this post\", \"LinkedIn comment\", \"write a comment\", \"reply to this post\", \"engage with this post\", \"my comments for today\"."
+version: "1.0.0"
+license: "MIT"
 ---
 
 # LinkedIn comment

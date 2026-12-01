@@ -1,8 +1,8 @@
 ---
-name: linkedin-hooks
-description: 'Writes LinkedIn post hooks (the first one or two lines) aimed at a specific buyer and offer. Two modes: build a hook library across hook types for an ICP, or write 10 hooks for one post you are about to publish and refine the pick. Uses real buyer language from call notes when available. Triggers: "LinkedIn hooks", "hook library", "generate hooks", "hook ideas", "hooks for this post", "opening line for", "first line for my post". Feeds the post skills in this plugin.'
-version: '1.0.0'
-license: MIT
+name: "linkedin-hooks"
+description: "Writes LinkedIn post hooks (the first one or two lines) aimed at a specific buyer and offer. Two modes: build a hook library across hook types for an ICP, or write 10 hooks for one post you are about to publish and refine the pick. Uses real buyer language from call notes when available. Triggers: \"LinkedIn hooks\", \"hook library\", \"generate hooks\", \"hook ideas\", \"hooks for this post\", \"opening line for\", \"first line for my post\". Feeds the post skills in this plugin."
+version: "1.0.0"
+license: "MIT"
 ---
 
 # LinkedIn hooks

@@ -1,11 +1,8 @@
 ---
-name: content-ops
-description: 'Turns a content strategy into a system a team can run: recurring series, a cross-channel calendar, content briefs,
-  a production pipeline with owners, and review steps before anything ships. Triggers: "content operations", "content calendar",
-  "content pipeline", "content briefs", "editorial workflow", "operationalise the strategy", "turn this into a calendar".
-  Reads the output of /content-strategy. Not for writing the pieces themselves.'
-version: '1.0.0'
-license: MIT
+name: "content-ops"
+description: "Turns a content strategy into a system a team can run: recurring series, a cross-channel calendar, content briefs, a production pipeline with owners, and review steps before anything ships. Triggers: \"content operations\", \"content calendar\", \"content pipeline\", \"content briefs\", \"editorial workflow\", \"operationalise the strategy\", \"turn this into a calendar\". Reads the output of /content-strategy. Not for writing the pieces themselves."
+version: "1.0.0"
+license: "MIT"
 ---
 
 # Content ops

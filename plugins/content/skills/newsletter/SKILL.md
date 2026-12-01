@@ -1,11 +1,8 @@
 ---
-name: newsletter
-description: 'Writes one B2B newsletter issue built on a single idea: picks the idea from your expert point of view and recent
-  work, structures it as hook, idea, proof, one takeaway and one call to action, then adds subject line options and a short
-  LinkedIn promo post. Triggers: "write our newsletter", "next newsletter issue", "newsletter draft", "write this week''s
-  newsletter", "newsletter subject lines". Not for long-form articles (use /thought-leadership).'
-version: '1.0.0'
-license: MIT
+name: "newsletter"
+description: "Writes one B2B newsletter issue built on a single idea: picks the idea from your expert point of view and recent work, structures it as hook, idea, proof, one takeaway and one call to action, then adds subject line options and a short LinkedIn promo post. Triggers: \"write our newsletter\", \"next newsletter issue\", \"newsletter draft\", \"write this week's newsletter\", \"newsletter subject lines\". Not for long-form articles (use /thought-leadership)."
+version: "1.0.0"
+license: "MIT"
 ---
 
 # Newsletter

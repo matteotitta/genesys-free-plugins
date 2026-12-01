@@ -1,15 +1,8 @@
 ---
-name: messaging
-description: >-
-  Builds a product messaging library from your positioning, your website and customer evidence: a
-  description, the status quo and alternatives, pain points with their knock-on consequences,
-  capabilities, functional, emotional and social benefits, branded features, the cost of doing nothing,
-  common objections with responses, and core messaging blocks (tagline, elevator pitch, value props,
-  proof, per-audience lines). Every claim sourced. Triggers: "product messaging", "messaging library",
-  "messaging framework", "value props", "capabilities and benefits", "what are our differentiators in
-  words". Run after /positioning. Not for choosing the position itself (use /positioning).
-version: '1.0.0'
-license: MIT
+name: "messaging"
+description: "Builds a product messaging library from your positioning, your website and customer evidence: a description, the status quo and alternatives, pain points with their knock-on consequences, capabilities, functional, emotional and social benefits, branded features, the cost of doing nothing, common objections with responses, and core messaging blocks (tagline, elevator pitch, value props, proof, per-audience lines). Every claim sourced. Triggers: \"product messaging\", \"messaging library\", \"messaging framework\", \"value props\", \"capabilities and benefits\", \"what are our differentiators in words\". Run after /positioning. Not for choosing the position itself (use /positioning)."
+version: "1.0.0"
+license: "MIT"
 ---
 
 # Messaging

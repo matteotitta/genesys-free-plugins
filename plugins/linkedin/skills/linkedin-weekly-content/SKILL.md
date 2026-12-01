@@ -1,8 +1,8 @@
 ---
-name: linkedin-weekly-content
-description: 'Plans and drafts a week of LinkedIn posts in two stops: first a plan (3 to 5 posts across personal, expert and carousel types, each tied to a buyer pain and your point of view, with hooks), then full drafts in your voice and a simple posting calendar. Reads your ICP and expert POV, uses the other skills in this plugin for hooks and drafts, and never posts anything. Triggers: "plan my LinkedIn week", "weekly LinkedIn", "LinkedIn content plan", "give me topics for this week", "write the week", "LinkedIn calendar".'
-version: '1.0.0'
-license: MIT
+name: "linkedin-weekly-content"
+description: "Plans and drafts a week of LinkedIn posts in two stops: first a plan (3 to 5 posts across personal, expert and carousel types, each tied to a buyer pain and your point of view, with hooks), then full drafts in your voice and a simple posting calendar. Reads your ICP and expert POV, uses the other skills in this plugin for hooks and drafts, and never posts anything. Triggers: \"plan my LinkedIn week\", \"weekly LinkedIn\", \"LinkedIn content plan\", \"give me topics for this week\", \"write the week\", \"LinkedIn calendar\"."
+version: "1.0.0"
+license: "MIT"
 ---
 
 # LinkedIn weekly content
