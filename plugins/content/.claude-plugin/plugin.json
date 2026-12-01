@@ -15,5 +15,7 @@
     "gtm",
     "claude-code",
     "skills"
-  ]
+  ],
+  "privacyPolicyUrl": "https://github.com/matteotitta/genesys-free-plugins/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/matteotitta/genesys-free-plugins/issues"
 }
