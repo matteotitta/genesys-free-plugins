@@ -38,7 +38,7 @@ Every skill reads your context files before it writes: `context/icp/`, `context/
 
 ## The full version
 
-This plugin has 5 of the 13 content skills, method only. Students of [Marketing Engineering University](https://maven.com/matteo-tittarelli/marketing-engineering-university-genesys-growth) get all of them, with the reference material, worked examples and output templates behind each one, plus the other 17 plugins.
+This plugin has 5 of the 13 content skills, method only. [Marketing Engineering University](https://genesysgrowth.com/resources/content-plugin) students get all of them, with the reference material, worked examples and output templates behind each one, plus the other 17 plugins.
 
 ## More free plugins
 

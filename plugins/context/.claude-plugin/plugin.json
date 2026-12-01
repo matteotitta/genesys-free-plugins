@@ -1,12 +1,12 @@
 {
   "name": "marketing-context",
   "version": "1.0.0",
-  "description": "The context layer every marketing skill reads first: ICP, competitors, positioning, messaging, voice, brand, goals. Free: 11 of the 17 context skills. The course has all of them: https://maven.com/matteo-tittarelli/marketing-engineering-university-genesys-growth",
+  "description": "The context layer every marketing skill reads first: ICP, competitors, positioning, messaging, voice, brand, goals. Free: 11 of the 17 context skills. The course has all of them: https://genesysgrowth.com/resources/context-plugin",
   "author": {
     "name": "Matteo Tittarelli",
     "url": "https://genesysgrowth.com"
   },
-  "homepage": "https://github.com/matteotitta/genesys-free-plugins/tree/main/plugins/context",
+  "homepage": "https://genesysgrowth.com/resources/context-plugin",
   "repository": "https://github.com/matteotitta/genesys-free-plugins",
   "license": "MIT",
   "keywords": [

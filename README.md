@@ -18,6 +18,6 @@ Then install the plugins you want:
 
 ## The full version
 
-These are the free versions, method only. Students of [Marketing Engineering University](https://maven.com/matteo-tittarelli/marketing-engineering-university-genesys-growth) get 18 plugins with the full skills, the reference material behind each one and a starter repo.
+These are the free versions, method only. [Marketing Engineering University](https://genesysgrowth.com/resources) students get 18 plugins with the full skills, the reference material behind each one and a starter repo.
 
 Built by [Matteo Tittarelli](https://www.linkedin.com/in/matteotittarelli/) at [Genesys Growth](https://genesysgrowth.com). MIT licensed.
