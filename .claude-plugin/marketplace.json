@@ -1,0 +1,31 @@
+{
+  "name": "genesys-free-plugins",
+  "owner": {
+    "name": "Matteo Tittarelli",
+    "url": "https://genesysgrowth.com"
+  },
+  "metadata": {
+    "description": "Free Claude Code plugins for B2B SaaS marketers: context, content and LinkedIn.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "marketing-context",
+      "source": "./plugins/context",
+      "description": "The context layer every marketing skill reads first: ICP, competitors, positioning, messaging, voice, brand, goals.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "marketing-content",
+      "source": "./plugins/content",
+      "description": "A content engine: audit what you have, plan what to write, run it, and ship long-form and a newsletter.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "marketing-linkedin",
+      "source": "./plugins/linkedin",
+      "description": "A LinkedIn system: profile, hooks, posts, carousels, comments, a weekly plan and an audit.",
+      "version": "1.0.0"
+    }
+  ]
+}

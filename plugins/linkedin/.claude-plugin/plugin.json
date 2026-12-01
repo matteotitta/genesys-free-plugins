@@ -1,0 +1,19 @@
+{
+  "name": "marketing-linkedin",
+  "version": "1.0.0",
+  "description": "A LinkedIn system: profile, hooks, posts, carousels, comments, a weekly plan and an audit. Free: 8 of the 12 linkedin skills. The course has all of them: https://maven.com/matteo-tittarelli/marketing-engineering-university-genesys-growth",
+  "author": {
+    "name": "Matteo Tittarelli",
+    "url": "https://genesysgrowth.com"
+  },
+  "homepage": "https://github.com/matteotitta/genesys-free-plugins/tree/main/plugins/linkedin",
+  "repository": "https://github.com/matteotitta/genesys-free-plugins",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "b2b-saas",
+    "gtm",
+    "claude-code",
+    "skills"
+  ]
+}
