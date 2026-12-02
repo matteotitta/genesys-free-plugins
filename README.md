@@ -1,3 +1,5 @@
+![genesys-free-plugins cover](.github/cover.png)
+
 # Free marketing plugins for Claude Code
 
 Three free plugins for B2B SaaS marketers. Start with context, because every other skill reads the files it writes.
