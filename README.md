@@ -4,6 +4,8 @@
 
 Three free plugins for B2B SaaS marketers. Start with context, because every other skill reads the files it writes.
 
+![genesys-free-plugins](.github/social-card.png)
+
 ## Install
 
 ```
